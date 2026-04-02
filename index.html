@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Styles | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Alex Styles</h1>
+    <button class="menu-toggle">☰</button>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#order">Order Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello, I’m Alex Styles — a professional graphic designer with over 7 years of experience in branding, digital illustration, and UI/UX design. I hold a Bachelor’s Degree in Visual Communication Design and have worked with startups, NGOs, and established businesses across industries.</p>
+    <p><strong>Professional Qualifications:</strong></p>
+    <ul>
+      <li>B.A. in Visual Communication Design</li>
+      <li>Certified Adobe Creative Suite Expert</li>
+      <li>Google UX Design Professional Certificate</li>
+    </ul>
+    <p><strong>Experience & Clients:</strong></p>
+    <ul>
+      <li>Designed brand identity for <em>Coffee Bloom</em> — increased customer engagement by 40%.</li>
+      <li>Collaborated with <em>EcoWear</em>, a sustainable fashion brand — boosted online sales through impactful campaigns.</li>
+      <li>Worked with <em>TravelMate</em> app startup — improved user retention with intuitive UI/UX design.</li>
+    </ul>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="grid">
+      <div class="project">
+        <img src="images/coffeebloom.jpg" alt="Coffee Bloom Branding">
+        <h3>Brand Identity: Coffee Bloom</h3>
+        <p>Logo, packaging, and social media templates for a boutique coffee shop.</p>
+        <blockquote>"Alex captured our brand perfectly — customers love the new look!" — Coffee Bloom CEO</blockquote>
+        <button class="order-btn" data-project="Coffee Bloom" data-cost="$500" data-time="2 weeks">Order This Project</button>
+      </div>
+      <div class="project">
+        <img src="images/travelmate.jpg" alt="TravelMate App UI">
+        <h3>UI/UX: TravelMate App</h3>
+        <p>Mobile app interface design for a travel planning startup.</p>
+        <blockquote>"The app feels so intuitive now — our users are thrilled!" — TravelMate Founder</blockquote>
+        <button class="order-btn" data-project="TravelMate App" data-cost="$800" data-time="3 weeks">Order This Project</button>
+      </div>
+      <div class="project">
+        <img src="images/UrbanLife.Jpg" alt="Urban Life Illustration">
+        <h3>Illustration Series: Urban Life</h3>
+        <p>Digital illustrations capturing the rhythm of city living.</p>
+        <blockquote>"Alex’s artwork brought our campaign to life." — Marketing Director</blockquote>
+        <button class="order-btn" data-project="Urban Life" data-cost="$400" data-time="1 week">Order This Project</button>
+      </div>
+      <div class="project">
+        <img src="images/eco-wear-2.png" alt="EcoWear Campaign">
+        <h3>Marketing Campaign: EcoWear</h3>
+        <p>Posters, social media ads, and lookbook for a sustainable fashion brand.</p>
+        <blockquote>"Our eco-conscious message shines through thanks to Alex." — EcoWear Manager</blockquote>
+        <button class="order-btn" data-project="EcoWear Campaign" data-cost="$600" data-time="2 weeks">Order This Project</button>
+      </div>
+      <div class="project">
+        <img src="images/NG_Hub-launch-1.webp" alt="TechHub Conference Design">
+        <h3>Event Design: TechHub Conference</h3>
+        <p>Stage visuals, banners, and digital assets for a tech conference.</p>
+        <blockquote>"The designs elevated our event experience." — TechHub Organizer</blockquote>
+        <button class="order-btn" data-project="TechHub Conference" data-cost="$700" data-time="2 weeks">Order This Project</button>
+      </div>
+      <div class="project">
+        <img src="images/357553-125661_1.jpg" alt="Art Magazine Cover">
+        <h3>Editorial Design: Art Magazine</h3>
+        <p>Cover and layout design for a contemporary art publication.</p>
+        <blockquote>"Alex’s design gave our magazine a fresh, modern appeal." — Editor-in-Chief</blockquote>
+        <button class="order-btn" data-project="Art Magazine" data-cost="$450" data-time="1 week">Order This Project</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <img id="modalImage" src="" alt="">
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+
+  <!-- Order Form Section -->
+  <section id="order">
+    <h2>Order a Project</h2>
+    <form id="orderForm">
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Paul Doe Mayor" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="0801 234 5678" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="paul.doe@example.com" required>
+
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" placeholder="No 4, Creative Avenue" required></textarea>
+
+      <label for="projectSelect">Select Project:</label>
+      <select id="projectSelect" name="projectSelect" required>
+        <option value="">--Choose a Project--</option>
+        <option value="Coffee Bloom" data-cost="$500" data-time="2 weeks">Coffee Bloom</option>
+        <option value="TravelMate App" data-cost="$800" data-time="3 weeks">TravelMate App</option>
+        <option value="Urban Life" data-cost="$400" data-time="1 week">Urban Life</option>
+        <option value="EcoWear Campaign" data-cost="$600" data-time="2 weeks">EcoWear Campaign</option>
+        <option value="TechHub Conference" data-cost="$700" data-time="2 weeks">TechHub Conference</option>
+        <option value="Art Magazine" data-cost="$450" data-time="1 week">Art Magazine</option>
+      </select>
+
+      <div id="projectDetails">
+        <p><strong>Cost:</strong> <span id="cost"></span></p>
+        <p><strong>Completion Time:</strong> <span id="time"></span></p>
+      </div>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>Alex Styles Design Studio</h3>
+      <p>Delivering creative solutions that inspire and connect brands with their audiences.</p>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><strong>Phone:</strong> +234 801 234 5678</p>
+      <p><strong>Email:</strong> alex.styles@designstudio.com</p>
+      <p><strong>Main Office:</strong> 123 Creative Avenue, Lagos, Nigeria</p>
+    </div>
+
+    <div class="footer-branches">
+      <h4>Branch Offices</h4>
+      <ul>
+        <li><strong>Abuja:</strong> 45 Innovation Street, Abuja, Nigeria</li>
+        <li><strong>Port Harcourt:</strong> 78 Design Hub Road, Port Harcourt, Nigeria</li>
+        <li><strong>London:</strong> 12 Art District, Shoreditch, London, UK</li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#order">Order Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Alex Styles | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+  <script>
+    // Handle project selection in form
+    const projectSelect = document.getElementById('projectSelect');
+    const costSpan = document.getElementById('cost');
+    const timeSpan = document.getElementById('time');
+
+    projectSelect.addEventListener('change', function() {
+      const selectedOption = this.options[this.selectedIndex];
+      costSpan.textContent = selectedOption.getAttribute('data-cost') || '';
+      timeSpan.textContent = selectedOption.getAttribute('data-time') || '';
+    });
+
+    // Handle "Order This Project" buttons
+    document.querySelectorAll('.order-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        projectSelect.value = btn.getAttribute('data-project');
+        costSpan.textContent = btn.getAttribute('data-cost');
+        timeSpan.textContent = btn.getAttribute('data-time');
+        document.getElementById('order').scrollIntoView({behavior: 'smooth'});
+      });
+    });
+
+    // Modal functionality
+    const modal = document.getElementById('projectModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalImage = document.getElementById('modalImage');
+    const modalDescription = document.getElementById('modalDescription');
+    const closeBtn = document.querySelector('.close');
+
+    document.querySelectorAll('.view-details').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const project = btn.closest('.project');
+        modalTitle.textContent = project.getAttribute('data-title');
+        modalImage.src = project.getAttribute('data-img');
+        modalDescription.textContent = project.getAttribute('data-description');
+        modal.style.display = 'block';
+      });
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) modal.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
